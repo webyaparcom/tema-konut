@@ -1588,7 +1588,33 @@
         "kontrolText": "#ffffff",
         "karartma": "45%",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "yukseklik": 82,
+        "eyebrow": {
+          "tr": "Emlak & danışmanlık",
+          "en": "Real estate & advice",
+          "ar": "عقارات واستشارات"
+        },
+        "title": {
+          "tr": "Doğru evi, birlikte bulalım",
+          "en": "Let’s find the right home together",
+          "ar": "لنجد المنزل المناسب معًا"
+        },
+        "cta1": {
+          "tr": "İlanlar",
+          "en": "Listings",
+          "ar": "الإعلانات"
+        },
+        "cta2": {
+          "tr": "Randevu iste",
+          "en": "Request a viewing",
+          "ar": "اطلب موعدًا"
+        },
+        "scroll_label": {
+          "tr": "Aşağı kaydır",
+          "en": "Scroll down",
+          "ar": "انزل للأسفل"
+        }
       },
       "data": [],
       "veri": {
@@ -1738,7 +1764,7 @@
       "name": "Değer Merkez Vurgu — ortada öne çıkan değer, iki yanda liste",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2111,7 +2137,7 @@
       "name": "Yorum Sosyal Gönderi — paylaşım kartı biçiminde yorumlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2444,7 +2470,7 @@
       "name": "SSS İkon Karo — açılınca satıra yayılan ikonlu karolar",
       "desing": {
         "max": "900px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2884,7 +2910,7 @@
       "local": "body",
       "desing": {
         "img": "emlak-danisman-1.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Emlak Danışman",
@@ -3134,7 +3160,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Bilgilerinizi bırakın; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Leave your details; we reply within two business days. No data is stored on this demo site.",
+          "ar": "اترك بياناتك وسنردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420200108",
